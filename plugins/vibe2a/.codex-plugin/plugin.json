@@ -1,0 +1,30 @@
+{
+  "name": "vibe2a",
+  "version": "0.2.1",
+  "description": "Grade public websites and fix SEO, security header, performance, structure and AI readiness issues in your project.",
+  "author": {
+    "name": "TriFused",
+    "url": "https://vibe2a.com"
+  },
+  "homepage": "https://vibe2a.com",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "website-grader",
+    "ai-readiness",
+    "security-headers",
+    "llms-txt",
+    "mcp",
+    "geo",
+    "aeo"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Vibe2A",
+    "shortDescription": "Grade a website and fix issues in your code",
+    "logo": "./icon.png",
+    "privacyPolicyURL": "https://vibe2a.com/privacy"
+  },
+  "repository": "https://github.com/Trifused/vibe2a-codex"
+}
